@@ -1,0 +1,20 @@
+{
+  "name": "oya-browser",
+  "displayName": "Oya Browser",
+  "description": "A real Chrome browser in Oya Cloud for Claude, separate from your own browser, that you can watch live and take over. Signs in with your Oya account.",
+  "version": "1.0.367",
+  "author": {
+    "name": "OyadotAI",
+    "url": "https://oyabrowser.com"
+  },
+  "homepage": "https://oyabrowser.com",
+  "privacyPolicyUrl": "https://oyabrowser.com/privacy",
+  "repository": "https://github.com/oya-browser/oya-browser",
+  "keywords": ["browser", "automation", "mcp", "chrome", "web-testing", "screenshots", "forms", "claude-code"],
+  "mcpServers": {
+    "oya": {
+      "type": "http",
+      "url": "https://oyabrowser.com/mcp/pool"
+    }
+  }
+}
